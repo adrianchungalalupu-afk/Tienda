@@ -792,8 +792,9 @@
         `Subtotal: S/ ${subtotal.toFixed(2)}`,
         `*Total: S/ ${total.toFixed(2)}*`
       ].join("\n");
-
-      const url = `https://wa.me/?text=${encodeURIComponent(message)}`;
+    
+      const numero = "51947149637";
+      const url = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank");
     }
 
